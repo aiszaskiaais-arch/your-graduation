@@ -1,0 +1,10 @@
+{
+  "description": "Album foto kenangan wisuda yang membantu lulusan melihat momen spesial dan mengklaim hadiah lewat COD di kampus atau pengiriman ke rumah.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
