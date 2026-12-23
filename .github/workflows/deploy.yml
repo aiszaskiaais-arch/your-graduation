@@ -24,8 +24,8 @@ jobs:
           cache: 'pnpm'
       - run: pnpm install --no-frozen-lockfile
       - run: pnpm run build
-      - run: pnpm run build
       - run: cp *.webp *.mp3 *.png dist/ 2>/dev/null || true
+      - run: sed -i 's|"/\([^"]*\.\(webp\|mp3\|png\)\)"|"/your-graduation/\1"|g' dist/assets/*.js dist/index.html 2>/dev/null || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
