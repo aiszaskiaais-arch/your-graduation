@@ -31,6 +31,8 @@ const photos = [
   },
 ] as const;
 
+const assetUrl = (file: string) => `${import.meta.env.BASE_URL}${file}`;
+
 const paths = {
   cap: "M2 10l10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v6",
   gift: "M3 8h18v4H3zm2 4v9h14v-9M12 8v13m0-13H8a2.5 2.5 0 1 1 2-4c1 1 2 4 2 4Zm0 0h4a2.5 2.5 0 1 0-2-4c-1 1-2 4-2 4Z",
@@ -80,7 +82,7 @@ function Photo({ file, alt, className }: { file: string; alt: string; className:
   ) : (
     <img
       className={className}
-      src={`${import.meta.env.BASE_URL}wisuda/${file}.webp`}
+      src={assetUrl(`${file}.webp`)}
       alt={alt}
       onError={() => setFailed(true)}
     />
@@ -132,7 +134,7 @@ function BackgroundMusic() {
     <>
       <audio
         ref={audio}
-        src={`${import.meta.env.BASE_URL}wisuda/kenangan-manis.mp3`}
+        src={assetUrl("kenangan-manis.mp3")}
         autoPlay
         preload="auto"
         onPlay={() => {
@@ -307,7 +309,7 @@ export default function App() {
                         Foto tidak tersedia
                       </span>
                       <img
-                        src={`${import.meta.env.BASE_URL}wisuda/${file}.webp`}
+                        src={assetUrl(`${file}.webp`)}
                         alt=""
                         draggable={false}
                         className="relative size-full object-cover object-[61%_center]"
@@ -450,13 +452,13 @@ export default function App() {
         </section>
         <div className="my-5 flex items-center justify-between gap-0.1 px-0.25 sm:px-6">
           <img
-            src={`${import.meta.env.BASE_URL}wisuda/stickermeme-1.webp`}
+            src={assetUrl("stickermeme-1.webp")}
             alt=""
             aria-hidden="true"
             className="pointer-events-none h-60 w-auto rotate-12 select-none object-contain sm:h-28"
           />
           <img
-            src={`${import.meta.env.BASE_URL}wisuda/stickermeme-2.webp`}
+            src={assetUrl("stickermeme-2.webp")}
             alt=""
             aria-hidden="true"
             className="pointer-events-none h-70 w-auto -rotate-12 select-none object-contain sm:h-28"
