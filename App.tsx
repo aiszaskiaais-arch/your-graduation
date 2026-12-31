@@ -155,6 +155,7 @@ function BackgroundMusic() {
         onClick={toggleMusic}
         className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-1.5 rounded-lg border border-[#d8c6bb] px-2 text-sm font-semibold text-wine hover:bg-[#f0e4dc] sm:px-3"
       >
+        <span aria-hidden="true" className="text-base leading-none">♫</span>
         <Icon name={playing ? "pause" : "play"} className="size-[17px]" />
         <span className="hidden sm:inline">{action}</span>
       </button>
